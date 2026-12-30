@@ -1,0 +1,7136 @@
+[
+ {
+  "table": "address",
+  "fields": [
+   {
+    "name": "address_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "firstname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "lastname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "company",
+    "type": "varchar(60)",
+    "extra": []
+   },
+   {
+    "name": "address_1",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "address_2",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "city",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "postcode",
+    "type": "varchar(10)",
+    "extra": []
+   },
+   {
+    "name": "country_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "zone_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "custom_field",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "default",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "address_id"
+  ],
+  "indexes": [
+   {
+    "name": "customer_id",
+    "key": [
+     "customer_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "address_format",
+  "fields": [
+   {
+    "name": "address_format_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "address_format",
+    "type": "text",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "address_format_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "api",
+  "fields": [
+   {
+    "name": "api_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "username",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "key",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "api_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "api_ip",
+  "fields": [
+   {
+    "name": "api_ip_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "api_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "api_ip_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "api_history",
+  "fields": [
+   {
+    "name": "api_history_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "api_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "call",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "api_history_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "attribute",
+  "fields": [
+   {
+    "name": "attribute_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "attribute_group_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "attribute_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "attribute_description",
+  "fields": [
+   {
+    "name": "attribute_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "attribute_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "attribute_group",
+  "fields": [
+   {
+    "name": "attribute_group_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "attribute_group_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "attribute_group_description",
+  "fields": [
+   {
+    "name": "attribute_group_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "attribute_group_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "banner",
+  "fields": [
+   {
+    "name": "banner_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "banner_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "banner_image",
+  "fields": [
+   {
+    "name": "banner_image_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "banner_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "title",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "link",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "image",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "banner_image_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "antispam",
+  "fields": [
+   {
+    "name": "antispam_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "keyword",
+    "type": "varchar(64)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "antispam_id"
+  ],
+  "indexes": [
+   {
+    "name": "keyword",
+    "key": [
+     "keyword"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "article",
+  "fields": [
+   {
+    "name": "article_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "topic_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "author",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "rating",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "article_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "article_comment",
+  "fields": [
+   {
+    "name": "article_comment_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "article_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "parent_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "author",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "comment",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "rating",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "article_comment_id"
+  ],
+  "indexes": [
+   {
+    "name": "article_id",
+    "key": [
+     "article_id"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "key": [
+     "customer_id"
+    ]
+   },
+   {
+    "name": "parent_id",
+    "key": [
+     "parent_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "article_description",
+  "fields": [
+   {
+    "name": "article_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "mediumtext",
+    "extra": []
+   },
+   {
+    "name": "image",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_title",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_description",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_keyword",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "article_id",
+   "language_id"
+  ],
+  "indexes": [
+   {
+    "name": "name",
+    "key": [
+     "name"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "article_rating",
+  "fields": [
+   {
+    "name": "article_rating_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "article_comment_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "article_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "rating",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "article_rating_id"
+  ],
+  "indexes": [
+   {
+    "name": "article_comment_id",
+    "key": [
+     "article_comment_id"
+    ]
+   },
+   {
+    "name": "article_id",
+    "key": [
+     "article_id"
+    ]
+   },
+   {
+    "name": "store_id",
+    "key": [
+     "store_id"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "key": [
+     "customer_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "article_to_layout",
+  "fields": [
+   {
+    "name": "article_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "layout_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "article_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "article_to_store",
+  "fields": [
+   {
+    "name": "article_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "article_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "article_to_tag",
+  "fields": [
+   {
+    "name": "article_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "tag_id",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "article_id",
+   "tag_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "topic",
+  "fields": [
+   {
+    "name": "topic_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "topic_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "topic_description",
+  "fields": [
+   {
+    "name": "topic_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "mediumtext",
+    "extra": []
+   },
+   {
+    "name": "image",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_title",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_description",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_keyword",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "topic_id",
+   "language_id"
+  ],
+  "indexes": [
+   {
+    "name": "name",
+    "key": [
+     "name"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "topic_to_layout",
+  "fields": [
+   {
+    "name": "topic_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "layout_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "topic_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "topic_to_store",
+  "fields": [
+   {
+    "name": "topic_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "topic_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "cart",
+  "fields": [
+   {
+    "name": "cart_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "session_id",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "subscription_plan_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "option",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "quantity",
+    "type": "int(5)",
+    "extra": []
+   },
+   {
+    "name": "override",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "price",
+    "type": "decimal(15,4)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "cart_id"
+  ],
+  "indexes": [
+   {
+    "name": "cart_id",
+    "key": [
+     "customer_id",
+     "session_id",
+     "product_id",
+     "subscription_plan_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "category",
+  "fields": [
+   {
+    "name": "category_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "image",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "parent_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "category_id"
+  ],
+  "indexes": [
+   {
+    "name": "parent_id",
+    "key": [
+     "parent_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "category_description",
+  "fields": [
+   {
+    "name": "category_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "mediumtext",
+    "extra": []
+   },
+   {
+    "name": "meta_title",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_description",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_keyword",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "category_id",
+   "language_id"
+  ],
+  "indexes": [
+   {
+    "name": "name",
+    "key": [
+     "name"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "category_filter",
+  "fields": [
+   {
+    "name": "category_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "filter_id",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "category_id",
+   "filter_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "category_path",
+  "fields": [
+   {
+    "name": "category_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "path_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "level",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "category_id",
+   "path_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "category_to_layout",
+  "fields": [
+   {
+    "name": "category_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "layout_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "category_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "category_to_store",
+  "fields": [
+   {
+    "name": "category_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "category_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "country",
+  "fields": [
+   {
+    "name": "country_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "iso_code_2",
+    "type": "varchar(2)",
+    "extra": []
+   },
+   {
+    "name": "iso_code_3",
+    "type": "varchar(3)",
+    "extra": []
+   },
+   {
+    "name": "address_format_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "postcode_required",
+    "type": "tinyint(1)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=1"
+    ]
+   }
+  ],
+  "primary": [
+   "country_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "country_description",
+  "fields": [
+   {
+    "name": "country_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "country_id",
+   "language_id"
+  ],
+  "indexes": [
+   {
+    "name": "name",
+    "key": [
+     "name"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "coupon",
+  "fields": [
+   {
+    "name": "coupon_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(20)",
+    "extra": []
+   },
+   {
+    "name": "type",
+    "type": "char(1)",
+    "extra": []
+   },
+   {
+    "name": "discount",
+    "type": "decimal(15,4)",
+    "extra": []
+   },
+   {
+    "name": "logged",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "shipping",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "total",
+    "type": "decimal(15,4)",
+    "extra": []
+   },
+   {
+    "name": "date_start",
+    "type": "date",
+    "extra": []
+   },
+   {
+    "name": "date_end",
+    "type": "date",
+    "extra": []
+   },
+   {
+    "name": "uses_total",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "uses_customer",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "coupon_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "coupon_category",
+  "fields": [
+   {
+    "name": "coupon_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "category_id",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "coupon_id",
+   "category_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "coupon_history",
+  "fields": [
+   {
+    "name": "coupon_history_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "coupon_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "amount",
+    "type": "decimal(15,4)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "coupon_history_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "coupon_product",
+  "fields": [
+   {
+    "name": "coupon_product_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "coupon_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "coupon_product_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "cron",
+  "fields": [
+   {
+    "name": "cron_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "code",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "cycle",
+    "type": "varchar(12)",
+    "extra": []
+   },
+   {
+    "name": "action",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "cron_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "currency",
+  "fields": [
+   {
+    "name": "currency_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "title",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(3)",
+    "extra": []
+   },
+   {
+    "name": "symbol_left",
+    "type": "varchar(12)",
+    "extra": []
+   },
+   {
+    "name": "symbol_right",
+    "type": "varchar(12)",
+    "extra": []
+   },
+   {
+    "name": "decimal_place",
+    "type": "int(1)",
+    "extra": [
+     "def=2"
+    ]
+   },
+   {
+    "name": "value",
+    "type": "double(15,8)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "currency_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer",
+  "fields": [
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "customer_group_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "firstname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "lastname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "email",
+    "type": "varchar(96)",
+    "extra": []
+   },
+   {
+    "name": "telephone",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "password",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "custom_field",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "newsletter",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "safe",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "commenter",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "token",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_id"
+  ],
+  "indexes": [
+   {
+    "name": "email",
+    "key": [
+     "email"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "customer_activity",
+  "fields": [
+   {
+    "name": "customer_activity_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "key",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "data",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_activity_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer_approval",
+  "fields": [
+   {
+    "name": "customer_approval_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "type",
+    "type": "varchar(9)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_approval_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer_authorize",
+  "fields": [
+   {
+    "name": "customer_authorize_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "token",
+    "type": "varchar(96)",
+    "extra": []
+   },
+   {
+    "name": "total",
+    "type": "int(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "user_agent",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_expire",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_authorize_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer_group",
+  "fields": [
+   {
+    "name": "customer_group_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "approval",
+    "type": "int(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "customer_group_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer_group_description",
+  "fields": [
+   {
+    "name": "customer_group_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "text",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_group_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer_history",
+  "fields": [
+   {
+    "name": "customer_history_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "comment",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_history_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer_login",
+  "fields": [
+   {
+    "name": "customer_login_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "email",
+    "type": "varchar(96)",
+    "extra": []
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "total",
+    "type": "int(4)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_login_id"
+  ],
+  "indexes": [
+   {
+    "name": "email",
+    "key": [
+     "email"
+    ]
+   },
+   {
+    "name": "ip",
+    "key": [
+     "ip"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "customer_ip",
+  "fields": [
+   {
+    "name": "customer_ip_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "country",
+    "type": "varchar(2)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_ip_id"
+  ],
+  "indexes": [
+   {
+    "name": "ip",
+    "key": [
+     "ip"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "customer_online",
+  "fields": [
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "url",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "referer",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "ip"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer_token",
+  "fields": [
+   {
+    "name": "customer_token_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "type",
+    "type": "varchar(10)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_token_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer_transaction",
+  "fields": [
+   {
+    "name": "customer_transaction_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "description",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "amount",
+    "type": "decimal(15,4)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_transaction_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer_search",
+  "fields": [
+   {
+    "name": "customer_search_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "keyword",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "category_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "sub_category",
+    "type": "tinyint(1)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "tinyint(1)",
+    "extra": []
+   },
+   {
+    "name": "products",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_search_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "customer_wishlist",
+  "fields": [
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "customer_id",
+   "store_id",
+   "product_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "download",
+  "fields": [
+   {
+    "name": "download_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "filename",
+    "type": "varchar(160)",
+    "extra": []
+   },
+   {
+    "name": "mask",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "download_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "download_description",
+  "fields": [
+   {
+    "name": "download_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "download_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "download_report",
+  "fields": [
+   {
+    "name": "download_report_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "download_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "country",
+    "type": "varchar(2)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "download_report_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "event",
+  "fields": [
+   {
+    "name": "event_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "code",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "trigger",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "action",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=1"
+    ]
+   }
+  ],
+  "primary": [
+   "event_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "extension",
+  "fields": [
+   {
+    "name": "extension_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "extension",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "type",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(128)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "extension_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "extension_install",
+  "fields": [
+   {
+    "name": "extension_install_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "extension_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "extension_download_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "version",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "author",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "link",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "extension_install_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "extension_path",
+  "fields": [
+   {
+    "name": "extension_path_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "extension_install_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "path",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "extension_path_id"
+  ],
+  "indexes": [
+   {
+    "name": "path",
+    "key": [
+     "path"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "filter",
+  "fields": [
+   {
+    "name": "filter_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "filter_group_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "filter_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "filter_description",
+  "fields": [
+   {
+    "name": "filter_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "filter_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "filter_group",
+  "fields": [
+   {
+    "name": "filter_group_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "filter_group_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "filter_group_description",
+  "fields": [
+   {
+    "name": "filter_group_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "filter_group_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "gdpr",
+  "fields": [
+   {
+    "name": "gdpr_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "email",
+    "type": "varchar(96)",
+    "extra": []
+   },
+   {
+    "name": "action",
+    "type": "varchar(6)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "gdpr_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "geo_zone",
+  "fields": [
+   {
+    "name": "geo_zone_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "geo_zone_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "identifier",
+  "fields": [
+   {
+    "name": "identifier_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(48)",
+    "extra": []
+   },
+   {
+    "name": "validation",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "identifier_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "information",
+  "fields": [
+   {
+    "name": "information_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=1"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "information_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "information_description",
+  "fields": [
+   {
+    "name": "information_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "title",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "mediumtext",
+    "extra": []
+   },
+   {
+    "name": "meta_title",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_description",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_keyword",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "information_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "information_to_layout",
+  "fields": [
+   {
+    "name": "information_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "layout_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "information_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "information_to_store",
+  "fields": [
+   {
+    "name": "information_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "information_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "language",
+  "fields": [
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(5)",
+    "extra": []
+   },
+   {
+    "name": "locale",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "extension",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "language_id"
+  ],
+  "indexes": [
+   {
+    "name": "name",
+    "key": [
+     "name"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "layout",
+  "fields": [
+   {
+    "name": "layout_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "layout_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "layout_module",
+  "fields": [
+   {
+    "name": "layout_module_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "layout_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "code",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "position",
+    "type": "varchar(14)",
+    "extra": []
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "layout_module_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "layout_route",
+  "fields": [
+   {
+    "name": "layout_route_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "layout_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "route",
+    "type": "varchar(64)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "layout_route_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "length_class",
+  "fields": [
+   {
+    "name": "length_class_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "value",
+    "type": "decimal(15,8)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "length_class_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "length_class_description",
+  "fields": [
+   {
+    "name": "length_class_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "title",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "unit",
+    "type": "varchar(4)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "length_class_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "location",
+  "fields": [
+   {
+    "name": "location_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "address",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "telephone",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "image",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "open",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "comment",
+    "type": "text",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "location_id"
+  ],
+  "indexes": [
+   {
+    "name": "name",
+    "key": [
+     "name"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "manufacturer",
+  "fields": [
+   {
+    "name": "manufacturer_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "image",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "manufacturer_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "manufacturer_description",
+  "fields": [
+   {
+    "name": "manufacturer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_title",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_description",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_keyword",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "manufacturer_id",
+   "language_id"
+  ],
+  "indexes": [
+   {
+    "name": "name",
+    "key": [
+     "name"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "manufacturer_to_layout",
+  "fields": [
+   {
+    "name": "manufacturer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "layout_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "manufacturer_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "manufacturer_to_store",
+  "fields": [
+   {
+    "name": "manufacturer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "manufacturer_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "menu",
+  "fields": [
+   {
+    "name": "menu_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "code",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "type",
+    "type": "varchar(8)",
+    "extra": []
+   },
+   {
+    "name": "route",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "parent",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "menu_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "menu_description",
+  "fields": [
+   {
+    "name": "menu_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "menu_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "modification",
+  "fields": [
+   {
+    "name": "modification_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "extension_install_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "author",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "version",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "link",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "xml",
+    "type": "mediumtext",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "modification_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "module",
+  "fields": [
+   {
+    "name": "module_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "setting",
+    "type": "mediumtext",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "module_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "notification",
+  "fields": [
+   {
+    "name": "notification_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "title",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "text",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "notification_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "option",
+  "fields": [
+   {
+    "name": "option_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "type",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "validation",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "option_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "option_description",
+  "fields": [
+   {
+    "name": "option_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(128)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "option_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "option_value",
+  "fields": [
+   {
+    "name": "option_value_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "option_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "image",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "option_value_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "option_value_description",
+  "fields": [
+   {
+    "name": "option_value_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "option_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(128)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "option_value_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "order",
+  "fields": [
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "subscription_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "invoice_no",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "invoice_prefix",
+    "type": "varchar(26)",
+    "extra": []
+   },
+   {
+    "name": "transaction_id",
+    "type": "varchar(100)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "store_name",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "store_url",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "customer_group_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "firstname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "lastname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "email",
+    "type": "varchar(96)",
+    "extra": []
+   },
+   {
+    "name": "telephone",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "custom_field",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "payment_address_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "payment_firstname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "payment_lastname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "payment_company",
+    "type": "varchar(60)",
+    "extra": []
+   },
+   {
+    "name": "payment_address_1",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "payment_address_2",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "payment_city",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "payment_postcode",
+    "type": "varchar(10)",
+    "extra": []
+   },
+   {
+    "name": "payment_country",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "payment_country_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "payment_zone",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "payment_zone_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "payment_address_format",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "payment_custom_field",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "payment_method",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "shipping_address_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "shipping_firstname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "shipping_lastname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "shipping_company",
+    "type": "varchar(60)",
+    "extra": []
+   },
+   {
+    "name": "shipping_address_1",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "shipping_address_2",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "shipping_city",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "shipping_postcode",
+    "type": "varchar(10)",
+    "extra": []
+   },
+   {
+    "name": "shipping_country",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "shipping_country_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "shipping_zone",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "shipping_zone_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "shipping_address_format",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "shipping_custom_field",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "shipping_method",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "comment",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "total",
+    "type": "decimal(15,4)",
+    "extra": [
+     "def=0.0000"
+    ]
+   },
+   {
+    "name": "order_status_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_code",
+    "type": "varchar(5)",
+    "extra": []
+   },
+   {
+    "name": "currency_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "currency_code",
+    "type": "varchar(3)",
+    "extra": []
+   },
+   {
+    "name": "currency_value",
+    "type": "decimal(15,8)",
+    "extra": [
+     "def=1.00000000"
+    ]
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "forwarded_ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "user_agent",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "accept_language",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "order_id"
+  ],
+  "indexes": [
+   {
+    "name": "email",
+    "key": [
+     "email"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "order_history",
+  "fields": [
+   {
+    "name": "order_history_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "order_status_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "notify",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "comment",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "order_history_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "order_option",
+  "fields": [
+   {
+    "name": "order_option_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "order_product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "product_option_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "product_option_value_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "value",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "type",
+    "type": "varchar(32)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "order_option_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "order_product",
+  "fields": [
+   {
+    "name": "order_product_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "master_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "model",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "quantity",
+    "type": "int(4)",
+    "extra": [
+     "def=1"
+    ]
+   },
+   {
+    "name": "price",
+    "type": "decimal(15,4)",
+    "extra": [
+     "def=0.0000"
+    ]
+   },
+   {
+    "name": "total",
+    "type": "decimal(15,4)",
+    "extra": [
+     "def=0.0000"
+    ]
+   },
+   {
+    "name": "tax",
+    "type": "decimal(15,4)",
+    "extra": [
+     "def=0.0000"
+    ]
+   }
+  ],
+  "primary": [
+   "order_product_id"
+  ],
+  "indexes": [
+   {
+    "name": "order_id",
+    "key": [
+     "order_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "order_subscription",
+  "fields": [
+   {
+    "name": "order_subscription_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "order_product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "quantity",
+    "type": "int(4)",
+    "extra": [
+     "def=1"
+    ]
+   },
+   {
+    "name": "subscription_plan_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "trial_price",
+    "type": "decimal(10,4)",
+    "extra": []
+   },
+   {
+    "name": "trial_tax",
+    "type": "decimal(15,4)",
+    "extra": []
+   },
+   {
+    "name": "trial_frequency",
+    "type": "enum(\\",
+    "extra": []
+   },
+   {
+    "name": "trial_cycle",
+    "type": "smallint(6)",
+    "extra": []
+   },
+   {
+    "name": "trial_duration",
+    "type": "smallint(6)",
+    "extra": []
+   },
+   {
+    "name": "trial_status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "price",
+    "type": "decimal(10,4)",
+    "extra": []
+   },
+   {
+    "name": "tax",
+    "type": "decimal(15,4)",
+    "extra": []
+   },
+   {
+    "name": "frequency",
+    "type": "enum(\\",
+    "extra": []
+   },
+   {
+    "name": "cycle",
+    "type": "smallint(6)",
+    "extra": [
+     "def=1"
+    ]
+   },
+   {
+    "name": "duration",
+    "type": "smallint(6)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "order_subscription_id"
+  ],
+  "indexes": [
+   {
+    "name": "order_id",
+    "key": [
+     "order_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "order_status",
+  "fields": [
+   {
+    "name": "order_status_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(32)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "order_status_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "order_total",
+  "fields": [
+   {
+    "name": "order_total_id",
+    "type": "int(10)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "extension",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "title",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "value",
+    "type": "decimal(15,4)",
+    "extra": [
+     "def=0.0000"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "order_total_id"
+  ],
+  "indexes": [
+   {
+    "name": "order_id",
+    "key": [
+     "order_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "product",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "master_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "model",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "location",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "variant",
+    "type": "text",
+    "extra": [
+     "def="
+    ]
+   },
+   {
+    "name": "override",
+    "type": "text",
+    "extra": [
+     "def="
+    ]
+   },
+   {
+    "name": "quantity",
+    "type": "int(4)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "stock_status_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "image",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "manufacturer_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "shipping",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=1"
+    ]
+   },
+   {
+    "name": "price",
+    "type": "decimal(15,4)",
+    "extra": [
+     "def=0.0000"
+    ]
+   },
+   {
+    "name": "points",
+    "type": "int(8)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "tax_class_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_available",
+    "type": "date",
+    "extra": []
+   },
+   {
+    "name": "weight",
+    "type": "decimal(15,8)",
+    "extra": [
+     "def=0.00000000"
+    ]
+   },
+   {
+    "name": "weight_class_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "length",
+    "type": "decimal(15,8)",
+    "extra": [
+     "def=0.00000000"
+    ]
+   },
+   {
+    "name": "width",
+    "type": "decimal(15,8)",
+    "extra": [
+     "def=0.00000000"
+    ]
+   },
+   {
+    "name": "height",
+    "type": "decimal(15,8)",
+    "extra": [
+     "def=0.00000000"
+    ]
+   },
+   {
+    "name": "length_class_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "subtract",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=1"
+    ]
+   },
+   {
+    "name": "minimum",
+    "type": "int(11)",
+    "extra": [
+     "def=1"
+    ]
+   },
+   {
+    "name": "sales",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "rating",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_attribute",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "attribute_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "text",
+    "type": "text",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_id",
+   "attribute_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_code",
+  "fields": [
+   {
+    "name": "product_code_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "identifier_id",
+    "type": "varchar(11)",
+    "extra": []
+   },
+   {
+    "name": "value",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_code_id"
+  ],
+  "indexes": [
+   {
+    "name": "identifier_id",
+    "key": [
+     "identifier_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "product_description",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "mediumtext",
+    "extra": []
+   },
+   {
+    "name": "meta_title",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_description",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "meta_keyword",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_id",
+   "language_id"
+  ],
+  "indexes": [
+   {
+    "name": "name",
+    "key": [
+     "name"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "product_discount",
+  "fields": [
+   {
+    "name": "product_discount_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "customer_group_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "quantity",
+    "type": "int(4)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "priority",
+    "type": "int(5)",
+    "extra": [
+     "def=1"
+    ]
+   },
+   {
+    "name": "price",
+    "type": "decimal(15,4)",
+    "extra": [
+     "def=0.0000"
+    ]
+   },
+   {
+    "name": "type",
+    "type": "char(1)",
+    "extra": [
+     "def=P"
+    ]
+   },
+   {
+    "name": "date_start",
+    "type": "date",
+    "extra": []
+   },
+   {
+    "name": "date_end",
+    "type": "date",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_discount_id"
+  ],
+  "indexes": [
+   {
+    "name": "product_id",
+    "key": [
+     "product_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "product_filter",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "filter_id",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_id",
+   "filter_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_image",
+  "fields": [
+   {
+    "name": "product_image_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "image",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "product_image_id"
+  ],
+  "indexes": [
+   {
+    "name": "product_id",
+    "key": [
+     "product_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "product_option",
+  "fields": [
+   {
+    "name": "product_option_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "option_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "value",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "required",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "product_option_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_option_value",
+  "fields": [
+   {
+    "name": "product_option_value_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "product_option_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "option_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "option_value_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "quantity",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "subtract",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "price",
+    "type": "decimal(15,4)",
+    "extra": []
+   },
+   {
+    "name": "points",
+    "type": "int(8)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "weight",
+    "type": "decimal(15,8)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_option_value_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_related",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "related_id",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_id",
+   "related_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_report",
+  "fields": [
+   {
+    "name": "product_report_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "country",
+    "type": "varchar(2)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_report_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_subscription",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "subscription_plan_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "customer_group_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "trial_price",
+    "type": "decimal(10,4)",
+    "extra": []
+   },
+   {
+    "name": "price",
+    "type": "decimal(10,4)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_id",
+   "subscription_plan_id",
+   "customer_group_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_to_category",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "category_id",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_id",
+   "category_id"
+  ],
+  "indexes": [
+   {
+    "name": "category_id",
+    "key": [
+     "category_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "product_to_download",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "download_id",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_id",
+   "download_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_to_layout",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "layout_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "product_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_to_store",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "product_id",
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_to_tag",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "tag_id",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "product_id",
+   "tag_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "product_viewed",
+  "fields": [
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "viewed",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "product_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "return",
+  "fields": [
+   {
+    "name": "return_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "firstname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "lastname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "email",
+    "type": "varchar(96)",
+    "extra": []
+   },
+   {
+    "name": "telephone",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "product",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "model",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "quantity",
+    "type": "int(4)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "opened",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "return_reason_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "return_action_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "return_status_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "comment",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "date_ordered",
+    "type": "date",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "return_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "return_action",
+  "fields": [
+   {
+    "name": "return_action_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "return_action_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "return_history",
+  "fields": [
+   {
+    "name": "return_history_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "return_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "return_status_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "notify",
+    "type": "tinyint(1)",
+    "extra": []
+   },
+   {
+    "name": "comment",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "return_history_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "return_reason",
+  "fields": [
+   {
+    "name": "return_reason_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(128)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "return_reason_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "return_status",
+  "fields": [
+   {
+    "name": "return_status_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(32)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "return_status_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "review",
+  "fields": [
+   {
+    "name": "review_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "author",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "text",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "rating",
+    "type": "int(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "review_id"
+  ],
+  "indexes": [
+   {
+    "name": "product_id",
+    "key": [
+     "product_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "session",
+  "fields": [
+   {
+    "name": "session_id",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "data",
+    "type": "mediumtext",
+    "extra": []
+   },
+   {
+    "name": "expire",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "session_id"
+  ],
+  "indexes": [
+   {
+    "name": "expire",
+    "key": [
+     "expire"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "setting",
+  "fields": [
+   {
+    "name": "setting_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "code",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "key",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "value",
+    "type": "mediumtext",
+    "extra": []
+   },
+   {
+    "name": "serialized",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "setting_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "ssr",
+  "fields": [
+   {
+    "name": "ssr_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "code",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "action",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "ssr_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "startup",
+  "fields": [
+   {
+    "name": "startup_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "code",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "action",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "startup_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "statistics",
+  "fields": [
+   {
+    "name": "statistics_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "code",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "value",
+    "type": "decimal(15,4)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "statistics_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "stock_status",
+  "fields": [
+   {
+    "name": "stock_status_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(32)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "stock_status_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "store",
+  "fields": [
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "url",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "store_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "subscription",
+  "fields": [
+   {
+    "name": "subscription_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "customer_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "payment_address_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "payment_method",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "shipping_address_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "shipping_method",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "subscription_plan_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "trial_price",
+    "type": "decimal(10,4)",
+    "extra": []
+   },
+   {
+    "name": "trial_tax",
+    "type": "decimal(10,4)",
+    "extra": []
+   },
+   {
+    "name": "trial_frequency",
+    "type": "enum(\\",
+    "extra": []
+   },
+   {
+    "name": "trial_cycle",
+    "type": "smallint(6)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "trial_duration",
+    "type": "smallint(6)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "trial_remaining",
+    "type": "smallint(6)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "trial_status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "price",
+    "type": "decimal(10,4)",
+    "extra": []
+   },
+   {
+    "name": "tax",
+    "type": "decimal(10,4)",
+    "extra": []
+   },
+   {
+    "name": "frequency",
+    "type": "enum(\\",
+    "extra": []
+   },
+   {
+    "name": "cycle",
+    "type": "smallint(6)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "duration",
+    "type": "smallint(6)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "remaining",
+    "type": "smallint(6)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_next",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "comment",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "subscription_status_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "language",
+    "type": "varchar(5)",
+    "extra": []
+   },
+   {
+    "name": "currency_code",
+    "type": "varchar(3)",
+    "extra": []
+   },
+   {
+    "name": "currency_value",
+    "type": "decimal(15,8)",
+    "extra": [
+     "def=1.00000000"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "subscription_id"
+  ],
+  "indexes": [
+   {
+    "name": "order_id",
+    "key": [
+     "order_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "subscription_history",
+  "fields": [
+   {
+    "name": "subscription_history_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "subscription_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "subscription_status_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "notify",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "comment",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "subscription_history_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "subscription_log",
+  "fields": [
+   {
+    "name": "subscription_log_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "subscription_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "subscription_log_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "subscription_product",
+  "fields": [
+   {
+    "name": "subscription_product_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "subscription_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "order_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "order_product_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "model",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "quantity",
+    "type": "int(4)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "trial_price",
+    "type": "decimal(10,4)",
+    "extra": []
+   },
+   {
+    "name": "trial_tax",
+    "type": "decimal(15,4)",
+    "extra": [
+     "def=0.0000"
+    ]
+   },
+   {
+    "name": "price",
+    "type": "decimal(10,4)",
+    "extra": []
+   },
+   {
+    "name": "tax",
+    "type": "decimal(15,4)",
+    "extra": [
+     "def=0.0000"
+    ]
+   }
+  ],
+  "primary": [
+   "subscription_product_id"
+  ],
+  "indexes": [
+   {
+    "name": "subscription_id",
+    "key": [
+     "subscription_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "subscription_option",
+  "fields": [
+   {
+    "name": "subscription_option_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "subscription_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "subscription_product_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "product_option_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "product_option_value_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "value",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "type",
+    "type": "varchar(32)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "subscription_option_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "subscription_plan",
+  "fields": [
+   {
+    "name": "subscription_plan_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "trial_frequency",
+    "type": "enum(\\",
+    "extra": []
+   },
+   {
+    "name": "trial_duration",
+    "type": "int(10)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "trial_cycle",
+    "type": "int(10)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "trial_status",
+    "type": "tinyint(4)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "frequency",
+    "type": "enum(\\",
+    "extra": []
+   },
+   {
+    "name": "duration",
+    "type": "int(10)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "cycle",
+    "type": "int(10)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "subscription_plan_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "subscription_plan_description",
+  "fields": [
+   {
+    "name": "subscription_plan_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "subscription_plan_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "subscription_status",
+  "fields": [
+   {
+    "name": "subscription_status_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(32)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "subscription_status_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "tag",
+  "fields": [
+   {
+    "name": "tag_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "tag",
+    "type": "text",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "tag_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "task",
+  "fields": [
+   {
+    "name": "task_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "code",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "action",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "args",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "response",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "enum(\\",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_modified",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "task_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "task_log",
+  "fields": [
+   {
+    "name": "task_log_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "code",
+    "type": "varchar(128)",
+    "extra": []
+   },
+   {
+    "name": "comment",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "task_log_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "tax_class",
+  "fields": [
+   {
+    "name": "tax_class_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "title",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "description",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "tax_class_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "tax_rate",
+  "fields": [
+   {
+    "name": "tax_rate_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "geo_zone_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "rate",
+    "type": "decimal(15,4)",
+    "extra": [
+     "def=0.0000"
+    ]
+   },
+   {
+    "name": "type",
+    "type": "char(1)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "tax_rate_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "tax_rate_to_customer_group",
+  "fields": [
+   {
+    "name": "tax_rate_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "customer_group_id",
+    "type": "int(11)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "tax_rate_id",
+   "customer_group_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "tax_rule",
+  "fields": [
+   {
+    "name": "tax_rule_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "tax_class_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "tax_rate_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "based",
+    "type": "varchar(10)",
+    "extra": []
+   },
+   {
+    "name": "priority",
+    "type": "int(5)",
+    "extra": [
+     "def=1"
+    ]
+   }
+  ],
+  "primary": [
+   "tax_rule_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "template",
+  "fields": [
+   {
+    "name": "template_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "route",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "mediumtext",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "template_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "translation",
+  "fields": [
+   {
+    "name": "translation_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "route",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "translation_id",
+   "store_id",
+   "language_id"
+  ],
+  "indexes": [
+   {
+    "name": "store",
+    "key": [
+     "store_id"
+    ]
+   },
+   {
+    "name": "language",
+    "key": [
+     "language_id"
+    ]
+   },
+   {
+    "name": "route",
+    "key": [
+     "route"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "translation_description",
+  "fields": [
+   {
+    "name": "translation_description_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "translation_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "key",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "value",
+    "type": "text",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "translation_description_id"
+  ],
+  "indexes": [
+   {
+    "name": "translation",
+    "key": [
+     "translation_id"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "upload",
+  "fields": [
+   {
+    "name": "upload_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "filename",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "upload_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "seo_url",
+  "fields": [
+   {
+    "name": "seo_url_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "store_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "key",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "value",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "keyword",
+    "type": "varchar(768)",
+    "extra": []
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "seo_url_id"
+  ],
+  "indexes": [
+   {
+    "name": "store",
+    "key": [
+     "store_id"
+    ]
+   },
+   {
+    "name": "language",
+    "key": [
+     "language_id"
+    ]
+   },
+   {
+    "name": "keyword",
+    "key": [
+     "keyword"
+    ]
+   },
+   {
+    "name": "query",
+    "key": [
+     "key",
+     "value"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "seo_regex",
+  "fields": [
+   {
+    "name": "seo_regex_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "key",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "match",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "replace",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "keyword",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "value",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "sort_order",
+    "type": "int(3)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "seo_regex_id"
+  ],
+  "indexes": [
+   {
+    "name": "sort_order",
+    "key": [
+     "sort_order"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "user",
+  "fields": [
+   {
+    "name": "user_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "user_group_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "username",
+    "type": "varchar(20)",
+    "extra": []
+   },
+   {
+    "name": "password",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "firstname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "lastname",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "email",
+    "type": "varchar(96)",
+    "extra": []
+   },
+   {
+    "name": "image",
+    "type": "varchar(255)",
+    "extra": [
+     "def="
+    ]
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": [
+     "def="
+    ]
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "user_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "user_authorize",
+  "fields": [
+   {
+    "name": "user_authorize_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "user_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "token",
+    "type": "varchar(96)",
+    "extra": []
+   },
+   {
+    "name": "total",
+    "type": "int(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "user_agent",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=0"
+    ]
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   },
+   {
+    "name": "date_expire",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "user_authorize_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "user_group",
+  "fields": [
+   {
+    "name": "user_group_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "name",
+    "type": "varchar(64)",
+    "extra": []
+   },
+   {
+    "name": "permission",
+    "type": "text",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "user_group_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "user_login",
+  "fields": [
+   {
+    "name": "user_login_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "user_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "ip",
+    "type": "varchar(40)",
+    "extra": []
+   },
+   {
+    "name": "user_agent",
+    "type": "varchar(255)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "user_login_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "user_token",
+  "fields": [
+   {
+    "name": "user_token_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "user_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "text",
+    "extra": []
+   },
+   {
+    "name": "type",
+    "type": "varchar(10)",
+    "extra": []
+   },
+   {
+    "name": "date_added",
+    "type": "datetime",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "user_token_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "weight_class",
+  "fields": [
+   {
+    "name": "weight_class_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "value",
+    "type": "decimal(15,8)",
+    "extra": [
+     "def=0.00000000"
+    ]
+   }
+  ],
+  "primary": [
+   "weight_class_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "weight_class_description",
+  "fields": [
+   {
+    "name": "weight_class_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "title",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "unit",
+    "type": "varchar(4)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "weight_class_id",
+   "language_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "zone",
+  "fields": [
+   {
+    "name": "zone_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "country_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "code",
+    "type": "varchar(32)",
+    "extra": []
+   },
+   {
+    "name": "status",
+    "type": "tinyint(1)",
+    "extra": [
+     "def=1"
+    ]
+   }
+  ],
+  "primary": [
+   "zone_id"
+  ],
+  "indexes": []
+ },
+ {
+  "table": "zone_description",
+  "fields": [
+   {
+    "name": "zone_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "language_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "name",
+    "type": "varchar(255)",
+    "extra": []
+   }
+  ],
+  "primary": [
+   "zone_id",
+   "language_id"
+  ],
+  "indexes": [
+   {
+    "name": "name",
+    "key": [
+     "name"
+    ]
+   }
+  ]
+ },
+ {
+  "table": "zone_to_geo_zone",
+  "fields": [
+   {
+    "name": "zone_to_geo_zone_id",
+    "type": "int(11)",
+    "extra": [
+     "AI"
+    ]
+   },
+   {
+    "name": "geo_zone_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "country_id",
+    "type": "int(11)",
+    "extra": []
+   },
+   {
+    "name": "zone_id",
+    "type": "int(11)",
+    "extra": [
+     "def=0"
+    ]
+   }
+  ],
+  "primary": [
+   "zone_to_geo_zone_id"
+  ],
+  "indexes": []
+ }
+]
